@@ -38,9 +38,12 @@ I am an **Informatics Engineering student** who loves turning ideas into functio
 ### ☁️ Let's Connect!
 Find me on the web where I share my code, projects, and visual works:
 
-[[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/alya-nuha-shabira-faidh-a89507348)
-[[https://img.shields.io/badge/GitHub-B29DD9?style=for-the-badge&logo=github&logoColor=white]](https://github.com/dhrahaya)
-[[https://img.shields.io/badge/Personal_Site-87CEEB?style=for-the-badge&logo=google-chrome&logoColor=white]](https://dhrahaya.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alya-nuha-shabira-faidh-a89507348)
+
+[![GitHub](https://img.shields.io/badge/GitHub-B29DD9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhrahaya)
+
+[![Portfolio](https://img.shields.io/badge/Personal_Site-87CEEB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://dhrahaya.github.io)
+
 
 <div align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJmZHVmYzh5bmx0ZzR3ZzB0ZzB0ZzB0ZzB0ZzB0ZzB0ZzB0ZzB0JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1z/3o7TKVUn7iM8FMEU24/giphy.gif" width="100px">
