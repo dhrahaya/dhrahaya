@@ -2,10 +2,6 @@
 
 ![Banner](https://raw.githubusercontent.com/mayhemantt/mayhemantt/main/assets/rainbow_divider.gif)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=B29DD9&height=200&section=header&text=Informatics%20Student%20%26%20Builder&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Blending%20logic%2C%20web%20development%2C%20and%20soft%20aesthetics&descAlignY=55&descSize=18" width="100%" />
-</div>
-
 ### 🪐 About Me
 I am an **Informatics Engineering student** who loves turning ideas into functional, clean, and visually pleasing digital solutions. Whether I am structuring backend logic, designing user interfaces, or capturing moments through photography, I enjoy blending technical problem-solving with soft, thoughtful aesthetics.
 
@@ -39,14 +35,6 @@ I am an **Informatics Engineering student** who loves turning ideas into functio
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhrahaya&show_icons=true&theme=soft-blue&bg_color=E6E6FA&title_color=7B68EE&icon_color=B29DD9&text_color=555555" alt="Alya's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhrahaya&layout=compact&theme=soft-blue&bg_color=E6E6FA&title_color=7B68EE&icon_color=B29DD9&text_color=555555" alt="Top Languages" />
-</p>
-
----
 
 ### ☁️ Let's Connect!
 Find me on the web where I share my code, projects, and visual works:
