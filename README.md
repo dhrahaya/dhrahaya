@@ -1,7 +1,5 @@
 # Hi there! I'm Alya Nuha Shabira Faidh ☁️✨
 
-[https://raw.githubusercontent.com/mayhemantt/mayhemantt/main/assets/rainbow_divider.gif]
-
 ### 🪐 About Me
 I am an **Informatics Engineering student** who loves turning ideas into functional, clean, and visually pleasing digital solutions. Whether I am structuring backend logic, designing user interfaces, or capturing moments through photography, I enjoy blending technical problem-solving with soft, thoughtful aesthetics.
 
